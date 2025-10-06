@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word & Text Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Word & Text Analyzer</h1>
+            <p>Type or paste your text below — or upload a .txt file</p>
+        </header>
+
+        <!-- Visible Text Box -->
+        <textarea
+            id="text-input"
+            placeholder="Start typing here..."
+            rows="10"
+        ></textarea>
+
+        <!-- File Upload -->
+        <div class="upload-section">
+            <label for="file-upload" class="upload-btn">
+                📂 Upload .txt File
+            </label>
+            <input type="file" id="file-upload" accept=".txt" style="display: none;" />
+        </div>
+
+        <!-- Stats Section -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Words</h3>
+                <p id="word-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Characters</h3>
+                <p id="char-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Spaces</h3>
+                <p id="space-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pages</h3>
+                <p id="page-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Sentences</h3>
+                <p id="sentence-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Paragraphs</h3>
+                <p id="paragraph-count">0</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Built with ❤️ by Anish | Powered by JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

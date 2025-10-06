@@ -1,0 +1,6 @@
+com\example\wordcounter\service\AnalysisService.class
+com\example\wordcounter\AnalysisController.class
+com\example\wordcounter\model\AnalysisRequest.class
+com\example\wordcounter\WordCounterApplication.class
+com\example\wordcounter\model\AnalysisResponse.class
+com\example\wordcounter\WordCounterApplication$1.class
